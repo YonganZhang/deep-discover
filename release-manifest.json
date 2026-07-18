@@ -1,0 +1,29 @@
+{
+  "aggregate_sha256": "4b89f8a2782ceafbfc7dee276c72acd08f1261f3a9fe621f2b9a92bd0d4e2e11",
+  "copyright_restricted_full_text_included": false,
+  "credentials_included": false,
+  "file_count": 15,
+  "files": {
+    ".github/workflows/tests.yml": "e64886a76c90f79af4d78ff646c8666170d8eca5d26871c24e630bc5b1cf7b88",
+    ".gitignore": "d3c2947515348e0cda54b4ad5122eb848a44edc87c1b3e2a893097a7291033a0",
+    "LICENSE": "d0a52384eaa23ca9bbc902b037910957e08a7eaee11ea6ae68f9528a2f99856f",
+    "README.md": "6c4ae4dc40e96833908f9eb866f1f2b222bb7132f0fd2afef9312cb563f37219",
+    "examples/domain-config.json": "5e2941735c507e155f77c5d00528df5fee37e24822aef19c6f845fb56b21be0b",
+    "examples/paper.md": "87261fc63b487db6b0a230ae82a06e5fb26bcbc610c9f1673401a476aa305444",
+    "package-release-manifest.json": "72fea1b53c41ddfb65792c67de5a752d50b6408d96b619797d7263e46be15d5f",
+    "pyproject.toml": "7f0d04ebe1cd1bfe42d29ee52bbdd0fe8e5ca5552f56be01d5aa33979e039845",
+    "setup.cfg": "7fcb35be53d7f61d87f0276d7d96bbfb0c754e25aab30ad293898f6f7c11be18",
+    "src/deep_discover/__init__.py": "d037a80a073c22db09e6d8762ef8d5ce3b8a57c0a739895a5753b186b15068e2",
+    "src/deep_discover/cli.py": "ed930dc563082d07364436642b7601ae4ecdce15b537bbca8a27a858b85fa915",
+    "src/deep_discover/discovery.py": "a9f137bd9877aa4bf1f92574eeb3c4abbcd66afc5c874052896b9c926e7e8b92",
+    "src/deep_discover/pipeline.py": "d1a8d0cc8296ec8c7fe3909d25ccab06090fcdfd570627efabfb92414e7678c7",
+    "src/deep_discover/schema.py": "30d9814baed5387d0b5496eeb63d3a46d157fa66389464b610e714d194899010",
+    "tests/test_pipeline.py": "3b8ae2139b20f6bc7d0d3038e5dd9f38cad91976cd1b3ddb74c4ea116997c2ef"
+  },
+  "generated_at": "2026-07-19",
+  "kind": "source-code",
+  "raw_provider_responses_included": false,
+  "release": "storyline-v4.1",
+  "schema_version": "deep-discover-public-release/v1",
+  "total_bytes": 38193
+}

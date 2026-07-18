@@ -1,0 +1,21 @@
+{
+  "schema_version": "release-manifest/v1",
+  "name": "deep-discover",
+  "version": "0.2.0",
+  "status": "public-release-v0.2.0",
+  "license": "MIT",
+  "python": ">=3.10",
+  "entrypoint": "deep-discover",
+  "public_url": "https://github.com/YonganZhang/deep-discover",
+  "benchmark_data_url": "https://github.com/YonganZhang/deep-discover-benchmark-data",
+  "corpus_included": false,
+  "tests": [
+    "python -m pytest -q"
+  ],
+  "capabilities": [
+    "Crossref and OpenAlex metadata discovery",
+    "checkpointed Cartographer-Reader-Auditor-Synthesizer extraction",
+    "provenance and deterministic validation"
+  ],
+  "claim_boundary": "A reproducible protocol implementation; it does not redistribute full text, and empirical performance claims require the separately frozen experiment evidence."
+}

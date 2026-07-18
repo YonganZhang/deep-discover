@@ -1,0 +1,18 @@
+{
+  "domain": {
+    "name": "synthetic-superconductivity",
+    "version": "1.0"
+  },
+  "schema": {
+    "fields": {
+      "material": {"type": "string", "required": true},
+      "condition": {"type": "string", "required": true},
+      "T_c_K": {"type": "number", "required": true},
+      "evidence": {"type": "string", "required": true}
+    }
+  },
+  "runtime": {
+    "reader_attempts": 3,
+    "retry_delay_seconds": 0
+  }
+}
